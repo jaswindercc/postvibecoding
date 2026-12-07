@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://postvibecoding.com/sitemap.xml

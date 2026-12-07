@@ -1,18 +1,18 @@
 /* PostVibeCoding — Mode-inspired redesign.
-   Dark forest green, warm cream, pale lime. Flat colour blocks, no shadows. */
+   Deep navy blue, light blue-grey, sky blue. Flat colour blocks, no shadows. */
 *{box-sizing:border-box}
 :root{
-  --green:#07332A; --green-2:#0C4433; --green-3:#1E6B3C; --green-deep:#052A22;
-  --lime:#C6F169; --lime-bright:#A6E22E; --lime-card:#D6F28A;
-  --cream:#F5F1E6; --cream-2:#FFFDF4;
-  --ink:#07332A; --text:#24463A; --muted:#5A6E61;
-  --cream-text:#F5F1E6; --cream-dim:#C4D6C8;
+  --green:#0B2B5B; --green-2:#123A75; --green-3:#1D4ED8; --green-deep:#081F42;
+  --lime:#BFDBFE; --lime-bright:#93C5FD; --lime-card:#DBEAFE;
+  --cream:#EEF4FF; --cream-2:#FFFFFF;
+  --ink:#0B2B5B; --text:#33415C; --muted:#5B6B8C;
+  --cream-text:#EDF2FF; --cream-dim:#B9C8E8;
   --radius:16px;
 }
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--cream-text);background:var(--green);line-height:1.6;font-size:18px}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--cream-text);line-height:1.08;margin:0 0 16px;font-weight:900;letter-spacing:-.01em}
-h1{font-size:clamp(2.6rem,6vw,5.5rem)}
+h1{font-size:clamp(2rem,4.2vw,3.6rem)}
 h2{font-size:clamp(2rem,3.8vw,3.5rem);text-align:center}
 h3{font-size:1.3rem}
 p{margin:0 0 14px}
@@ -24,7 +24,7 @@ a:hover{text-decoration:underline}
 .sub{max-width:38em;margin:0 auto 48px;text-align:center;color:var(--cream-dim);font-size:1.1rem}
 section{padding:128px 0}
 
-/* FLOATING PILL NAV — cream pill on dark green, not sticky */
+/* FLOATING PILL NAV — light pill on navy, not sticky */
 header.site{background:var(--green);padding:28px 32px 0}
 .nav{max-width:1260px;margin:0 auto;background:var(--cream);border-radius:999px;min-height:80px;display:flex;align-items:center;gap:28px;padding:12px 16px 12px 30px}
 .logo{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:1.45rem;color:var(--green);letter-spacing:-.02em;white-space:nowrap}
@@ -37,14 +37,14 @@ header.site{background:var(--green);padding:28px 32px 0}
 .btn:hover{background:var(--green-2);color:var(--lime);text-decoration:none}
 .btn.small{padding:11px 22px;font-size:15px}
 .btn.ghost{background:transparent;color:var(--cream);border:1.5px solid var(--cream)}
-.btn.ghost:hover{background:rgba(245,241,230,.1);color:var(--cream)}
+.btn.ghost:hover{background:rgba(238,244,255,.1);color:var(--cream)}
 .btn.dark{background:var(--green-2);color:var(--lime);border:1px solid var(--lime)}
 .btn.dark:hover{background:var(--green-3);color:var(--lime)}
 .btn.lime{background:var(--lime);color:var(--green)}
 .btn.lime:hover{background:var(--lime-bright);color:var(--green)}
 .menu-btn{display:none;margin-left:auto;background:none;border:0;font-size:1.6rem;color:var(--green);cursor:pointer}
 
-/* HERO — dark green, left aligned, lime highlight blocks */
+/* HERO — navy, left aligned, sky-blue highlight blocks */
 .hero{background:var(--green);padding:72px 0 140px}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .hero .pill{display:block;color:var(--lime);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin-bottom:28px}
@@ -60,16 +60,16 @@ header.site{background:var(--green);padding:28px 32px 0}
 .hero .trustline strong{color:var(--lime)}
 
 /* APP WINDOW — pure CSS visual, a broken app screen */
-.appwin{background:#0B2E25;border:1px solid rgba(198,241,105,.3);border-radius:16px;overflow:hidden;transform:rotate(1.5deg)}
-.appwin-bar{display:flex;align-items:center;gap:8px;padding:14px 18px;background:#0A2A21}
-.appwin-bar i{width:11px;height:11px;border-radius:50%;background:#1E6B3C;display:block}
+.appwin{background:#0E2F5E;border:1px solid rgba(191,219,254,.35);border-radius:16px;overflow:hidden;transform:rotate(1.5deg)}
+.appwin-bar{display:flex;align-items:center;gap:8px;padding:14px 18px;background:#0C2A55}
+.appwin-bar i{width:11px;height:11px;border-radius:50%;background:#1D4ED8;display:block}
 .appwin-bar i:first-child{background:#C65A4A}
 .appwin-bar span{margin-left:10px;color:var(--cream-dim);font-size:13px;font-weight:600}
 .appwin-body{padding:24px 22px}
 .appwin-row{display:flex;justify-content:space-between;align-items:center;color:var(--cream-text);font-weight:600;font-size:15px;margin-bottom:12px}
 .appwin-row b.bad{color:#FF9B8A;font-weight:700}
 .appwin-row b.wait{color:var(--lime);font-weight:700}
-.appwin-line{height:12px;border-radius:6px;background:#1E6B3C;margin-bottom:12px}
+.appwin-line{height:12px;border-radius:6px;background:#1D4ED8;margin-bottom:12px}
 .appwin-line.short{width:62%}
 .appwin-err{margin-top:18px;background:rgba(255,155,138,.14);border:1px solid rgba(255,155,138,.4);color:#FFB3A7;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:600}
 
@@ -83,7 +83,7 @@ header.site{background:var(--green);padding:28px 32px 0}
 .pcard strong{color:var(--green)}
 .pcard .mark{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--green);color:var(--lime);align-items:center;justify-content:center;font-weight:900;font-size:15px;margin-right:10px;vertical-align:2px}
 
-/* HOW — dark green rounded panel, bento tiles */
+/* HOW — navy rounded panel, bento tiles */
 .panel{background:var(--green-2);border-radius:24px;padding:64px 48px 56px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .step{background:var(--lime-card);border-radius:var(--radius);padding:30px 24px;color:var(--green)}
@@ -105,10 +105,10 @@ section.included .sub{color:var(--muted)}
 .included .card h3{color:var(--green);margin-bottom:8px}
 .included .card p{margin:0;color:var(--text);font-size:16px}
 .included .card p a{color:var(--green-3);font-weight:700}
-.card .icon{width:46px;height:46px;border-radius:12px;background:rgba(7,51,42,.08);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card .icon{width:46px;height:46px;border-radius:12px;background:rgba(11,43,91,.08);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
 .card .icon svg{width:24px;height:24px}
 
-/* CASE STUDIES — dark green, flat cream/lime cards */
+/* CASE STUDIES — navy, flat light cards */
 .cs{margin-top:56px}
 .cs h3{font-size:1.6rem;text-align:center}
 .cs .sub{margin-bottom:28px}
@@ -119,21 +119,21 @@ section.included .sub{color:var(--muted)}
 .cs .card p{margin:0;color:var(--text);font-size:16px}
 .cs .card .tag{display:inline-block;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px;color:var(--green)}
 
-/* FAQ — dark green, flat panels */
+/* FAQ — navy, flat panels */
 .faq{max-width:820px;margin:0 auto}
 .faq details{background:var(--green-2);border-radius:var(--radius);padding:22px 26px;margin-bottom:14px}
 .faq summary{font-weight:700;color:var(--cream);cursor:pointer;font-size:1.08rem}
 .faq summary::-webkit-details-marker{display:none}
 .faq details p{margin:12px 0 0;color:var(--cream-dim)}
 
-/* FINAL CTA — giant lime wordmark left, copy right */
+/* FINAL CTA — giant sky-blue wordmark left, copy right */
 .final-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
 .final-word{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(3rem,7vw,5.5rem);line-height:1;color:var(--lime);letter-spacing:-.02em;word-break:break-word}
 .final h2{text-align:left;color:var(--cream);margin-bottom:18px}
 .final p{color:var(--cream-dim);font-size:1.1rem}
 .final .cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px}
 
-/* CONTACT / FORM — dark green panel, cream inputs */
+/* CONTACT / FORM — navy panel, light inputs */
 .contact{max-width:680px;margin:0 auto;background:var(--green-2);border-radius:24px;padding:56px 48px;text-align:center}
 .contact h2{color:var(--cream)}
 .contact p{color:var(--cream-dim)}
@@ -146,7 +146,7 @@ section.included .sub{color:var(--muted)}
 .contact .err{display:none;margin-top:16px;color:#FF9B8A;font-weight:700;text-align:center}
 .hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 
-/* FOOTER — dark green, giant lime wordmark */
+/* FOOTER — navy, giant sky-blue wordmark */
 footer{background:var(--green-deep);padding:88px 0 40px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:56px;margin-bottom:56px}
 .foot-word{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1;color:var(--lime);letter-spacing:-.02em;margin-bottom:20px;word-break:break-word}
@@ -154,7 +154,7 @@ footer p{font-size:15px;margin:0 0 10px;color:var(--cream-dim)}
 footer p strong{color:var(--lime);text-transform:uppercase;letter-spacing:.12em;font-size:13px}
 footer a{color:var(--cream-text)}
 footer a:hover{color:var(--lime);text-decoration:none}
-footer .fine{border-top:1px solid rgba(245,241,230,.2);padding-top:22px;font-size:14px;color:var(--cream-dim)}
+footer .fine{border-top:1px solid rgba(238,244,255,.2);padding-top:22px;font-size:14px;color:var(--cream-dim)}
 
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}

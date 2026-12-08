@@ -47,7 +47,8 @@ const FORM_ENDPOINT = "";
 
       var name = (form.querySelector('[name="name"]').value || "").trim();
       var email = (form.querySelector('[name="email"]').value || "").trim();
-      var tool = form.querySelector('[name="tool"]').value || "";
+      var toolEl = form.querySelector('[name="tool"]');
+      var tool = toolEl ? toolEl.value : "";
       var message = (form.querySelector('[name="message"]').value || "").trim();
       var honeypot = form.querySelector('[name="f_website"]');
       if (honeypot && honeypot.value) return; /* bot */
@@ -75,7 +76,7 @@ const FORM_ENDPOINT = "";
       var fd = new FormData();
       fd.append("name", name);
       fd.append("email", email);
-      fd.append("tool", tool);
+      if (tool) fd.append("tool", tool);
       fd.append("message", message);
       fd.append("mysource", "PostVibeCoding");
       btn.disabled = true;

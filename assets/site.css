@@ -1,5 +1,5 @@
 /* PostVibeCoding — Mode-inspired template (FROZEN layout).
-   Fresh blue #0075DD, light theme, dark text everywhere. Flat colour blocks, no shadows. */
+   Fresh blue #0075DD used a lot: solid blue hero, panel, card, final CTA, footer. Light sections between. Dark text on light, white text on blue. Flat colour blocks, no shadows. */
 *{box-sizing:border-box}
 :root{
   --blue:#0075DD; --blue-dark:#005CB2; --navy:#0B2B5B; --navy-2:#123A75;
@@ -44,20 +44,22 @@ header.site{background:var(--paper);padding:28px 32px 0}
 .btn.lime:hover{background:var(--blue-dark);color:#fff}
 .menu-btn{display:none;margin-left:auto;background:none;border:0;font-size:1.6rem;color:var(--ink);cursor:pointer}
 
-/* HERO — light blue, left aligned, sky highlight blocks */
-.hero{background:var(--paper);padding:72px 0 140px}
+/* HERO — solid fresh blue, white text, white highlight blocks */
+.hero{background:var(--blue);padding:72px 0 140px}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
-.hero .pill{display:block;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin-bottom:28px}
-.hero h1{margin-bottom:28px}
-.hero h1 .hl{display:inline-block;background:var(--sky);color:var(--ink);padding:.02em .28em;border-radius:.16em;line-height:1.24;margin-bottom:.14em}
+.hero .pill{display:block;color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin-bottom:28px}
+.hero h1{margin-bottom:28px;color:#fff}
+.hero h1 .hl{display:inline-block;background:#fff;color:var(--blue);padding:.02em .28em;border-radius:.16em;line-height:1.24;margin-bottom:.14em}
 .hero h1 .hl.l2{margin-left:.6em}
 .hero h1 .hl.l3{margin-left:1.2em}
-.hero p.lede{max-width:34em;margin:0 0 32px;font-size:1.18rem;color:var(--text)}
+.hero p.lede{max-width:34em;margin:0 0 32px;font-size:1.18rem;color:rgba(255,255,255,.92)}
 .hero .cta-row{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.hero .text-link{color:var(--blue);font-weight:700;font-size:15px}
-.hero .text-link:hover{color:var(--blue-dark);text-decoration:none}
-.hero .trustline{margin-top:32px;font-size:15px;color:var(--muted)}
-.hero .trustline strong{color:var(--blue)}
+.hero .btn{background:#fff;color:var(--blue)}
+.hero .btn:hover{background:var(--sky-3);color:var(--blue)}
+.hero .text-link{color:#fff;font-weight:700;font-size:15px}
+.hero .text-link:hover{color:var(--sky);text-decoration:none}
+.hero .trustline{margin-top:32px;font-size:15px;color:rgba(255,255,255,.85)}
+.hero .trustline strong{color:#fff}
 
 /* APP WINDOW — pure CSS visual, a broken app screen */
 .appwin{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;transform:rotate(1.5deg)}
@@ -73,18 +75,22 @@ header.site{background:var(--paper);padding:28px 32px 0}
 .appwin-line.short{width:62%}
 .appwin-err{margin-top:18px;background:#FFF1F0;border:1px solid #F5C6C6;color:#B42318;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:600}
 
-/* PROBLEM — two large flat cards */
+/* PROBLEM — one white card, one solid blue card */
 .problem-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1080px;margin:0 auto}
 .pcard{border-radius:var(--radius);padding:40px 36px}
 .pcard.cream{background:var(--white);color:var(--ink);border:1px solid var(--line)}
-.pcard.lime{background:var(--sky-2);color:var(--ink)}
+.pcard.lime{background:var(--blue);color:#fff}
 .pcard p{margin:0 0 22px}
 .pcard p:last-child{margin:0}
 .pcard strong{color:var(--blue)}
+.pcard.lime strong{color:#fff}
 .pcard .mark{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin-right:10px;vertical-align:2px}
+.pcard.lime .mark{background:#fff;color:var(--blue)}
 
-/* HOW — light blue rounded panel, bento tiles */
-.panel{background:var(--sky-3);border-radius:24px;padding:64px 48px 56px}
+/* HOW — solid blue panel, white bento tiles */
+.panel{background:var(--blue);border-radius:24px;padding:64px 48px 56px}
+.panel h2{color:#fff}
+.panel .sub{color:rgba(255,255,255,.85)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;color:var(--ink)}
 .step.cream{background:var(--sky-2)}
@@ -147,15 +153,15 @@ section.final{background:var(--blue)}
 .contact .err{display:none;margin-top:16px;color:#B42318;font-weight:700;text-align:center}
 .hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 
-/* FOOTER — dark navy, bright readable text */
-footer{background:var(--navy);padding:88px 0 40px}
+/* FOOTER — solid fresh blue, white text */
+footer{background:var(--blue);padding:88px 0 40px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:56px;margin-bottom:56px}
-.foot-word{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1;color:var(--sky);letter-spacing:-.02em;margin-bottom:20px;word-break:break-word}
-footer p{font-size:15px;margin:0 0 10px;color:#D7E3F8}
-footer p strong{color:var(--sky);text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.foot-word{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1;color:#fff;letter-spacing:-.02em;margin-bottom:20px;word-break:break-word}
+footer p{font-size:15px;margin:0 0 10px;color:rgba(255,255,255,.85)}
+footer p strong{color:#fff;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
 footer a{color:#fff}
 footer a:hover{color:var(--sky);text-decoration:none}
-footer .fine{border-top:1px solid rgba(255,255,255,.25);padding-top:22px;font-size:14px;color:#D7E3F8}
+footer .fine{border-top:1px solid rgba(255,255,255,.35);padding-top:22px;font-size:14px;color:rgba(255,255,255,.85)}
 
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -176,4 +182,62 @@ footer .fine{border-top:1px solid rgba(255,255,255,.25);padding-top:22px;font-si
   .navlinks.open{display:flex}
   .menu-btn{display:block}
   header.site{position:relative}
+}
+
+/* CSS GRAPHICS — same flat style as the hero app window, no images */
+.viz{max-width:1080px;margin:64px auto 0}
+.viz-pair{display:grid;grid-template-columns:1fr 64px 1fr;gap:0;align-items:center}
+.viz-arrow{text-align:center;font-size:2.4rem;color:var(--blue);font-weight:900}
+.viz-cap{text-align:center;color:var(--muted);font-size:15px;margin-top:16px}
+.appwin.fixed{transform:rotate(-1.5deg)}
+.appwin-row b.ok{color:#137A2E;font-weight:700}
+.appwin-ok{margin-top:18px;background:#EAF7EE;border:1px solid #BFE6C6;color:#137A2E;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:700}
+/* Dashboard card */
+.dash{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px}
+.dash-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.dash-top strong{color:var(--ink);font-size:1.05rem}
+.dash-top span{color:#137A2E;font-weight:700;font-size:14px;background:#EAF7EE;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.dash-num{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:2.6rem;color:var(--ink);line-height:1}
+.dash-num small{font-size:1rem;color:var(--muted);font-family:Inter,system-ui,sans-serif;font-weight:600}
+.bars{display:flex;gap:10px;align-items:flex-end;height:120px;margin:24px 0 8px}
+.bars i{flex:1;border-radius:6px 6px 0 0;background:var(--sky-2);display:block}
+.bars i.hot{background:var(--blue)}
+.dash-days{display:flex;gap:10px;justify-content:space-between;color:var(--muted);font-size:13px}
+.dash-foot{color:var(--muted);font-size:15px;margin:16px 0 0}
+/* Phone mockup */
+.phone{width:270px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:32px;padding:14px}
+.phone-screen{background:var(--sky-3);border-radius:22px;padding:20px 16px;min-height:340px}
+.phone-notch{width:90px;height:8px;border-radius:99px;background:var(--ink);margin:0 auto 18px;opacity:.25}
+.phone-screen h4{color:var(--ink);font-size:1.05rem;margin:0 0 14px;font-family:Fraunces,Georgia,serif}
+.phone-line{height:12px;border-radius:6px;background:var(--white);margin-bottom:10px}
+.phone-line.short{width:60%}
+.phone-btn{margin-top:18px;background:var(--blue);color:#fff;text-align:center;font-weight:700;border-radius:999px;padding:12px;font-size:15px}
+.phone-row{display:flex;justify-content:space-between;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:8px}
+.phone-row b{color:#137A2E}
+/* Checklist card */
+.checks{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px}
+.checks h3{margin-bottom:18px}
+.check{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);color:var(--text);font-size:16px}
+.check:first-of-type{border-top:0}
+.check i{flex:none;width:26px;height:26px;border-radius:50%;background:#EAF7EE;color:#137A2E;display:flex;align-items:center;justify-content:center;font-weight:900;font-style:normal;font-size:15px}
+/* Audit score report */
+.report{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center}
+.score{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--blue) 0 92%, var(--sky-2) 92% 100%);display:flex;align-items:center;justify-content:center}
+.score b{width:116px;height:116px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--ink);font-family:Fraunces,Georgia,serif;font-size:2rem;line-height:1}
+.score b small{font-size:.8rem;font-family:Inter,system-ui,sans-serif;color:var(--muted);font-weight:600}
+.meter{margin-bottom:14px}
+.meter span{display:flex;justify-content:space-between;color:var(--ink);font-weight:600;font-size:15px;margin-bottom:6px}
+.meter i{display:block;height:10px;border-radius:99px;background:var(--sky-2)}
+.meter i em{display:block;height:10px;border-radius:99px;background:var(--blue);font-style:normal}
+/* Launch timeline */
+.tline{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:8px}
+.tstep{text-align:center}
+.tstep .dot{width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;font-size:1.2rem;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.tstep h3{font-size:1.1rem;margin-bottom:6px}
+.tstep p{color:var(--muted);font-size:15px;margin:0}
+@media (max-width:860px){
+  .viz-pair{grid-template-columns:1fr}
+  .viz-arrow{transform:rotate(90deg)}
+  .report{grid-template-columns:1fr;justify-items:center}
+  .tline{grid-template-columns:1fr 1fr}
 }

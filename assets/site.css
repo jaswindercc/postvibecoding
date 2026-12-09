@@ -241,3 +241,9 @@ footer .fine{border-top:1px solid rgba(255,255,255,.35);padding-top:22px;font-si
   .report{grid-template-columns:1fr;justify-items:center}
   .tline{grid-template-columns:1fr 1fr}
 }
+
+/* Ghost buttons on blue — white, always readable */
+.hero .btn.ghost{background:#fff;color:var(--blue);border-color:#fff}
+.hero .btn.ghost:hover{background:var(--sky-3);color:var(--blue)}
+.final .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.final .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}

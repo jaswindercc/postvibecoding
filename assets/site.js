@@ -1,8 +1,8 @@
 /* PostVibeCoding — shared site script. One file, used by every page. */
-/* FORM BACKEND: not wired yet. Set FORM_ENDPOINT to the real form URL
+/* FORM BACKEND: wired to PostVibeCoding Leads Apps Script (own sheet + script).
    before launch. Until then the form shows the confirmation message
    locally and nothing is sent anywhere. */
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KIkgOWRaglNqPdX_fFkm3F56f4XMBafY8yxFSzkyREtcIEtK83sF/exec";
 
 (function () {
   "use strict";

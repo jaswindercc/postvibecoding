@@ -90,10 +90,9 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
   });
 })();
 
-/* Floating fast-quote popup -> WhatsApp Business + lead log (Dec 16, 2026) */
+/* Floating fast-quote popup -> email + sheet lead only (Dec 16, 2026). No WhatsApp: Jas removed it same day, does not want people reaching out there for now. */
 (function () {
   "use strict";
-  var WA_NUMBER = "16472618184"; /* Jas, WhatsApp Business */
 
   var btn = document.createElement("button");
   btn.className = "fq-btn";
@@ -148,8 +147,7 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
     err.style.display = "none";
 
     /* Log the lead to the same sheet/email backend as the page forms.
-       Jas likes the email lead (Dec 16, 2026) — no auto WhatsApp redirect,
-       it lands on WhatsApp's ugly long-link page on desktop. */
+       Email lead only (Dec 16, 2026) — no WhatsApp redirect or chat button. */
     if (typeof FORM_ENDPOINT !== "undefined" && FORM_ENDPOINT) {
       var fd = new FormData();
       fd.append("name", name);

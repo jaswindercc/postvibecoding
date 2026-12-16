@@ -248,7 +248,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.35);padding-top:22px;font-si
 .final .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .final .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
 
-/* Floating fast-quote button + WhatsApp popup (added Dec 16, 2026) */
+/* Floating fast-quote button + popup (added Dec 16, 2026) */
 .fq-btn{position:fixed;right:20px;bottom:20px;z-index:999;background:#25D366;color:#fff;border:0;border-radius:999px;padding:14px 22px;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:9px;box-shadow:0 6px 20px rgba(11,43,91,.25)}
 .fq-btn:hover{background:#1EBE5B}
 .fq-btn svg{width:20px;height:20px;fill:#fff;flex:none}

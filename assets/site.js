@@ -115,7 +115,7 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
     '<label>App link (optional)<input name="applink" type="text" placeholder="https://your-app..."></label>' +
     '<label>What is wrong?<textarea name="message" required placeholder="e.g. Login breaks, payments fail, cannot launch..."></textarea></label>' +
     '<input name="f_website" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">' +
-    '<button class="fq-send" type="submit">Send on WhatsApp</button>' +
+    '<button class="fq-send" type="submit">Get my fast quote</button>' +
     '<div class="fq-err"></div>' +
     "</form>";
 
@@ -147,7 +147,9 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
     }
     err.style.display = "none";
 
-    /* Log the lead to the same sheet/email backend as the page forms */
+    /* Log the lead to the same sheet/email backend as the page forms.
+       Jas likes the email lead (Dec 16, 2026) — no auto WhatsApp redirect,
+       it lands on WhatsApp's ugly long-link page on desktop. */
     if (typeof FORM_ENDPOINT !== "undefined" && FORM_ENDPOINT) {
       var fd = new FormData();
       fd.append("name", name);
@@ -157,10 +159,11 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
       fetch(FORM_ENDPOINT, { method: "POST", body: fd, mode: "no-cors" }).catch(function () {});
     }
 
-    var text = "Hi, I'm " + name + ". I need a fast quote for my app.\n" +
-      (applink ? "App link: " + applink + "\n" : "") +
-      "Problem: " + message;
-    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
-    toggle(false);
+    form.innerHTML =
+      '<p style="color:var(--ink);font-weight:700;font-size:16px;margin:6px 0 4px">Sent &#10004;</p>' +
+      '<p style="margin:0 0 14px">We got your request and will reply fast. Want to talk right now?</p>' +
+      '<a class="fq-send" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUMBER + '?text=' +
+      encodeURIComponent("Hi, I'm " + name + ". I just sent a fast quote request for my app.") +
+      '">Chat on WhatsApp</a>';
   });
 })();

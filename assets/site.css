@@ -247,3 +247,20 @@ footer .fine{border-top:1px solid rgba(255,255,255,.35);padding-top:22px;font-si
 .hero .btn.ghost:hover{background:var(--sky-3);color:var(--blue)}
 .final .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .final .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+
+/* Floating fast-quote button + WhatsApp popup (added Dec 16, 2026) */
+.fq-btn{position:fixed;right:20px;bottom:20px;z-index:999;background:#25D366;color:#fff;border:0;border-radius:999px;padding:14px 22px;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:9px;box-shadow:0 6px 20px rgba(11,43,91,.25)}
+.fq-btn:hover{background:#1EBE5B}
+.fq-btn svg{width:20px;height:20px;fill:#fff;flex:none}
+.fq-pop{position:fixed;right:20px;bottom:86px;z-index:1000;width:min(360px,calc(100vw - 40px));background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:none;box-shadow:0 12px 36px rgba(11,43,91,.22)}
+.fq-pop.open{display:block}
+.fq-pop h3{margin:0 28px 4px 0;font-size:1.25rem}
+.fq-pop p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.fq-pop label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:10px 0 4px}
+.fq-pop input,.fq-pop textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:Inter,system-ui,sans-serif;font-size:15px;color:var(--text);background:var(--paper)}
+.fq-pop textarea{resize:vertical;min-height:64px}
+.fq-pop .fq-send{width:100%;margin-top:16px;background:#25D366;color:#fff;border:0;border-radius:999px;padding:13px;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:15px;cursor:pointer}
+.fq-pop .fq-send:hover{background:#1EBE5B}
+.fq-pop .fq-err{display:none;color:#C62828;font-size:14px;margin-top:10px}
+.fq-close{position:absolute;top:12px;right:14px;background:none;border:0;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:2px 6px}
+@media (max-width:560px){.fq-btn{right:14px;bottom:14px;padding:13px 18px}.fq-pop{right:14px;bottom:78px}}

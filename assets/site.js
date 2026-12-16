@@ -108,7 +108,7 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
   pop.innerHTML =
     '<button class="fq-close" type="button" aria-label="Close">&times;</button>' +
     "<h3>Get a fast quote</h3>" +
-    "<p>Tell us what is wrong. We reply on WhatsApp.</p>" +
+    "<p>Tell us what is wrong. We reply fast by email.</p>" +
     '<form class="fq-form" novalidate>' +
     '<label>Your name<input name="name" type="text" autocomplete="name" required></label>' +
     '<label>Email<input name="email" type="email" autocomplete="email" required></label>' +
@@ -161,9 +161,6 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzL-oZSQKRA1pU_KI
 
     form.innerHTML =
       '<p style="color:var(--ink);font-weight:700;font-size:16px;margin:6px 0 4px">Sent &#10004;</p>' +
-      '<p style="margin:0 0 14px">We got your request and will reply fast. Want to talk right now?</p>' +
-      '<a class="fq-send" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUMBER + '?text=' +
-      encodeURIComponent("Hi, I'm " + name + ". I just sent a fast quote request for my app.") +
-      '">Chat on WhatsApp</a>';
+      '<p style="margin:0">We got your request and will reply fast by email.</p>';
   });
 })();
